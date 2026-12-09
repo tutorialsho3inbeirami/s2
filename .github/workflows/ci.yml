@@ -11,8 +11,10 @@ jobs:
 
     steps:
       - name: checkout code
-        run: git clone https://github.com/tutorialsho3inbeirami/s2.git
-
+        run: |
+          git clone https://github.com/tutorialsho3inbeirami/s2.git
+          mv s2{*,} .
+          
       - name: install python and pip 
         run: sudo apt-get update && sudo apt-get install -y python3 
 
